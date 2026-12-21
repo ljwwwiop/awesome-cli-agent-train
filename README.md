@@ -22,6 +22,7 @@
 | :-----: | :--------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------: | :---------: | :---------: |
 | 2026-02-11 | Huawei Technologies & Zhejiang University & Institute of Automation, CAS | [CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion](https://arxiv.org/abs/2602.10999) | [Code](https://github.com/LiberCoders/CLI-Gym) | Arxiv | CLI agent, environment inversion, task generation |
 | 2026-02-14 | Stanford University & Microsoft Research & UW-Madison | [Endless Terminals: Scaling RL Environments for Terminal Agents](https://arxiv.org/abs/2601.16443) | [Code](https://github.com/kanishkg/endless-terminals) | Arxiv | terminal agent, RL environment, PPO, TerminalBench |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - | Productivity |
 
 
 ---
